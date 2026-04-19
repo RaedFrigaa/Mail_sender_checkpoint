@@ -1,0 +1,22 @@
+{
+  "name": "nodejs-modules-checkpoint",
+  "version": "1.0.0",
+  "description": "Node.js checkpoint exercises for built-in, local, and third-party modules",
+  "main": "main.js",
+  "scripts": {
+    "task1": "node readFile.js",
+    "task2": "node main.js",
+    "task3": "node emailSender.js"
+  },
+  "keywords": [
+    "nodejs",
+    "fs",
+    "modules",
+    "nodemailer"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "nodemailer": "^6.10.1"
+  }
+}
